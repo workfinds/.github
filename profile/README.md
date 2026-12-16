@@ -4,7 +4,7 @@ workfinds is a free job search site that brings remote, hybrid and onsite jobs f
 
 ## What we stand for
 
-- **Only open jobs, linked to the employer's own posting.** We read company career sites, list what is open, and take closed jobs down. workfinds never applies for you.
+- **Only open jobs, linked to the original posting.** We read company career pages, job boards and public job banks, list what is open, and take closed jobs down. Every job links to its original posting (the employer's, or the board's where the board holds the application). workfinds never applies for you.
 - **No ads and no third-party trackers.** Results are ordered by relevance and recency, never by payment, and the site analytics use no cookies.
 - **No AI mass auto-apply.** We don't add to the flood of job applications.
 - **Your language.** The site and the apps come in 31 interface languages.
